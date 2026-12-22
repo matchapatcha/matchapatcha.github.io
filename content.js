@@ -64,6 +64,14 @@ window.PORTFOLIO = {
       tags: ["picoCTF", "TryHackMe", "Forensics", "Crypto"],
       link: "",
       repo: ""
+    },
+    {
+      title: "Krillobyte",
+      kind: "Browser game",
+      summary: "A daily trivia game about IT, networking, and computer science, where rarer answers sink you deeper into the ocean. 1,000 prompts, and a new dive every day. Inspired by krillion.io.",
+      tags: ["JavaScript", "HTML", "CSS", "Canvas"],
+      link: "https://aidenaydenjian.dev/krillobyte/",
+      repo: "https://github.com/matchapatcha/matchapatcha.github.io/tree/main/krillobyte"
     }
   ],
 
